@@ -1,0 +1,23 @@
+__pycache__/
+# 官方資料（依規定不上傳）
+aicup2026_go_training_v1.1/
+aicup2026_rank_prediction_tests_20261030/
+# 執行時產生的中間檔；只保留附上的權重
+work/*
+!work/pol_v2/
+work/pol_v2/*
+!work/pol_v2/model.pt
+!work/pol_v2/args.json
+!work/ident/
+work/ident/*
+!work/ident/ida*.pt
+submissions/
+# KataGo 執行檔與網路自行下載
+tools/katago/*
+!tools/katago/analysis.cfg
+# 報告文件含個資
+report/*.docx
+report/*.pdf
+report/contacts.json
+report/fig_data.npz
+report/ablation.json

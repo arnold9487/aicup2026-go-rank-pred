@@ -1,0 +1,1 @@
+{"name": "pol_v2", "steps": 50000, "games": 64, "P": 16, "lr": 0.001, "c": 160, "blocks": 10, "eval_every": 10000, "eval_q": 250, "full": false, "bench": false, "v2": true}
